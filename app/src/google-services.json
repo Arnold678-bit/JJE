@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "909822353642",
+    "project_id": "jijiexpress-4e1d6",
+    "storage_bucket": "jijiexpress-4e1d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:909822353642:android:c32fe58ab5a3c613af3793",
+        "android_client_info": {
+          "package_name": "com.example.jijiexpress"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbT-cQi-wwHPXDpdzQkXyohUiU1Oqv-9c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
